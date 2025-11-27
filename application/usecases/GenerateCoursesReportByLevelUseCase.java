@@ -15,7 +15,7 @@ public class GenerateCoursesReportByLevelUseCase {
         this.courseRepository = courseRepository;
     }
 
-    public List<Course> generateCoursesReportByLevel() {
+    public List<Course> execute() {
         List<Course> courses = courseRepository.findByDifficultyLevel(null);
         Collections.sort(courses, Comparator.comparing(Course::getTitle));
         return courses;

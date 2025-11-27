@@ -12,7 +12,7 @@ public class CancelEnrollmentUseCase {
         this.enrollmentRepository = enrollmentRepository;
     }
     
-    public void cancelEnrollment(Enrollment enrollment) {
+    public void execute(Enrollment enrollment) {
         Student student = enrollment.getStudent();
         enrollmentRepository.delete(enrollment);
         student.deleteEnrollment(enrollment);

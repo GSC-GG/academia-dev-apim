@@ -11,7 +11,7 @@ public class ManageCourseStatusUseCase {
         this.courseRepository = courseRepository;
     }
 
-    public Course manageCourseStatus(Course course) {
+    public Course execute(Course course) {
         return courseRepository.save(course);
     }
 }

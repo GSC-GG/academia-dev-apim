@@ -14,7 +14,7 @@ public class VerifyEnrollmentsUseCase {
         this.enrollmentRepository = enrollmentRepository;
     }
 
-    public List<Enrollment> verifyEnrollments(Student student) {
+    public List<Enrollment> execute(Student student) {
         return enrollmentRepository.findByStudent(student);
     }
 }

@@ -11,8 +11,7 @@ public class AnswerTicketUseCase {
         this.supportTicketQueue = supportTicketQueue;
     }
 
-    public SupportTicket answerTicket() {
-        return supportTicketQueue.nextTicket()
-                .orElse(null);
+    public SupportTicket execute() {
+        return supportTicketQueue.nextTicket();
     }
 }

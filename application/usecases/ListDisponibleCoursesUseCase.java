@@ -13,7 +13,7 @@ public class ListDisponibleCoursesUseCase {
         this.courseRepository = courseRepository;
     }
     
-    public List<Course> listDisponibleCourses() {
+    public List<Course> execute() {
         return courseRepository.findAllDisponible();
     }
 }

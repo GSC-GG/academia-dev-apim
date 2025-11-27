@@ -1,7 +1,5 @@
 package application.usecases;
 
-import java.util.Optional;
-
 import application.repositories.UserRepository;
 import domain.entities.User;
 
@@ -13,7 +11,7 @@ public class AuthenticationUseCase {
         this.userRepository = userRepository;
     }
 
-    public Optional<User> authenticate(String email) {
+    public User execute(String email) {
         return userRepository.findByEmail(email);
     }
 }

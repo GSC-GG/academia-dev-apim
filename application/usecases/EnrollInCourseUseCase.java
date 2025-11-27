@@ -14,7 +14,7 @@ public class EnrollInCourseUseCase {
         this.enrollmentRepository = enrollmentRepository;
     }
 
-    public Enrollment enrollInCourse(Student student, Course course) throws EnrollmentException {
+    public Enrollment execute(Student student, Course course) throws EnrollmentException {
         Enrollment enrollment = student.enrollInCourse(course);
         return enrollmentRepository.save(enrollment);
     }

@@ -11,7 +11,7 @@ public class OpenTicketUseCase {
         this.supportTicketQueue = supportTicketQueue;
     }
 
-    public SupportTicket openTicket(SupportTicket supportTicket) {
+    public SupportTicket execute(SupportTicket supportTicket) {
         return supportTicketQueue.addTicket(supportTicket);
     }
 }

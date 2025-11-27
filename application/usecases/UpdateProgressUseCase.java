@@ -12,7 +12,7 @@ public class UpdateProgressUseCase {
         this.enrollmentRepository = enrollmentRepository;
     }
 
-    public Enrollment updateProgress(Enrollment enrollment, int value) throws EnrollmentException {
+    public Enrollment execute(Enrollment enrollment, int value) throws EnrollmentException {
         enrollment.addProgressPercentage(value);
         return enrollmentRepository.save(enrollment);
     }
